@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allan Renaud — Développeur Full-Stack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="curseur-lueur" id="curseurLueur"></div>
+    <div class="fond-grille"></div>
+    <div class="fond-aura"></div>
+
+    <header class="entete" id="entete">
+        <a href="#accueil" class="logo">AR<span>.</span></a>
+        <nav class="navigation" id="navigation">
+            <a href="#accueil" class="lien-nav actif">Accueil</a>
+            <a href="#apropos" class="lien-nav">À propos</a>
+            <a href="#competences" class="lien-nav">Compétences</a>
+            <a href="#projets" class="lien-nav">Projets</a>
+            <a href="#contact" class="lien-nav">Contact</a>
+            <a href="../blog/index.html" class="lien-nav">Projet Pro ↗</a>
+        </nav>
+        <button class="burger" id="burger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <section class="accueil" id="accueil">
+        <div class="accueil-contenu">
+            <p class="accueil-salut reveal">Bonjour, je suis</p>
+            <h1 class="accueil-nom reveal">Allan Renaud</h1>
+            <h2 class="accueil-role reveal">
+                <span class="prefixe">Je suis</span>
+                <span class="role-anime" id="roleAnime"></span>
+                <span class="curseur-texte">|</span>
+            </h2>
+            <p class="accueil-desc reveal">
+                Étudiant en B3 à Keyce Academy, je conçois des applications web
+                modernes de bout en bout — du front élégant au back robuste.
+            </p>
+            <div class="accueil-actions reveal">
+                <a href="#projets" class="bouton bouton-plein">Voir mes projets</a>
+                <a href="#contact" class="bouton bouton-vide">Me contacter</a>
+            </div>
+            <div class="accueil-reseaux reveal">
+                <a href="https://github.com/IItoXX" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+                <a href="mailto:allanrenaud34@gmail.com" aria-label="Email">Email</a>
+            </div>
+        </div>
+        <div class="accueil-defilement">
+            <span></span>
+            <p>défiler</p>
+        </div>
+    </section>
+
+    <section class="section apropos" id="apropos">
+        <div class="section-entete reveal">
+            <span class="section-num">01</span>
+            <h2 class="section-titre">À propos</h2>
+        </div>
+        <div class="apropos-grille">
+            <div class="apropos-texte reveal">
+                <p>
+                    Passionné par le développement web, je transforme des idées en
+                    produits concrets. Mon terrain de jeu : créer des interfaces
+                    soignées, des API performantes et des architectures qui tiennent
+                    la route.
+                </p>
+                <p>
+                    Curieux et autonome, j'aime explorer de nouvelles technologies et
+                    pousser chaque projet vers un rendu propre et professionnel. Je
+                    vise un poste de <strong>Développeur Full-Stack</strong> où je
+                    pourrai allier créativité et rigueur technique.
+                </p>
+                <div class="apropos-stats">
+                    <div class="stat">
+                        <span class="stat-nombre" data-cible="8">0</span>
+                        <p>Projets réalisés</p>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-nombre" data-cible="12">0</span>
+                        <p>Technologies maîtrisées</p>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-nombre" data-cible="3">0</span>
+                        <p>Années de code</p>
+                    </div>
+                </div>
+            </div>
+            <div class="apropos-carte reveal">
+                <div class="carte-vitre">
+                    <div class="carte-points"><span></span><span></span><span></span></div>
+                    <pre><code><span class="cd-mot">const</span> <span class="cd-var">allan</span> = {
+  <span class="cd-cle">role</span>: <span class="cd-txt">'Full-Stack'</span>,
+  <span class="cd-cle">ecole</span>: <span class="cd-txt">'Keyce Academy'</span>,
+  <span class="cd-cle">niveau</span>: <span class="cd-txt">'B3'</span>,
+  <span class="cd-cle">stack</span>: [<span class="cd-txt">'JS'</span>, <span class="cd-txt">'Angular'</span>, <span class="cd-txt">'NestJS'</span>],
+  <span class="cd-cle">motivation</span>: <span class="cd-num">100</span>
+};</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section competences" id="competences">
+        <div class="section-entete reveal">
+            <span class="section-num">02</span>
+            <h2 class="section-titre">Compétences</h2>
+        </div>
+        <div class="competences-grille">
+            <div class="comp-bloc reveal">
+                <h3>Front-End</h3>
+                <ul class="comp-liste">
+                    <li><span>HTML / CSS</span><i data-niveau="90"></i></li>
+                    <li><span>JavaScript</span><i data-niveau="85"></i></li>
+                    <li><span>Angular</span><i data-niveau="80"></i></li>
+                    <li><span>React</span><i data-niveau="70"></i></li>
+                </ul>
+            </div>
+            <div class="comp-bloc reveal">
+                <h3>Back-End</h3>
+                <ul class="comp-liste">
+                    <li><span>NestJS / Node</span><i data-niveau="80"></i></li>
+                    <li><span>PHP / Symfony</span><i data-niveau="78"></i></li>
+                    <li><span>SQL / MySQL</span><i data-niveau="82"></i></li>
+                    <li><span>API REST</span><i data-niveau="85"></i></li>
+                </ul>
+            </div>
+            <div class="comp-bloc reveal">
+                <h3>Outils & DevOps</h3>
+                <ul class="comp-liste">
+                    <li><span>Git / GitHub</span><i data-niveau="88"></i></li>
+                    <li><span>Docker</span><i data-niveau="72"></i></li>
+                    <li><span>Linux</span><i data-niveau="70"></i></li>
+                    <li><span>Figma</span><i data-niveau="68"></i></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="section projets" id="projets">
+        <div class="section-entete reveal">
+            <span class="section-num">03</span>
+            <h2 class="section-titre">Projets</h2>
+        </div>
+        <div class="projets-grille">
+            <article class="projet-carte reveal" data-tilt>
+                <div class="projet-haut">
+                    <span class="projet-tag">Projet annuel</span>
+                    <div class="projet-liens">
+                        <a href="https://github.com/IItoXX/Projet-Fil-Rouge" target="_blank" rel="noopener" aria-label="Code">↗</a>
+                    </div>
+                </div>
+                <h3 class="projet-titre">Flapazon</h3>
+                <p class="projet-desc">
+                    Marketplace en architecture microservices au thème rétro « an 2000 ».
+                    Conception complète du back et du front en équipe.
+                </p>
+                <ul class="projet-techno">
+                    <li>NestJS</li><li>Angular</li><li>Microservices</li>
+                </ul>
+            </article>
+
+            <article class="projet-carte reveal" data-tilt>
+                <div class="projet-haut">
+                    <span class="projet-tag">E-commerce</span>
+                    <div class="projet-liens">
+                        <a href="https://github.com/IItoXX/tp-allgames" target="_blank" rel="noopener" aria-label="Code">↗</a>
+                    </div>
+                </div>
+                <h3 class="projet-titre">AllGames</h3>
+                <p class="projet-desc">
+                    Boutique gaming complète avec back-office EasyAdmin, panier,
+                    gestion produits et interface Tailwind responsive.
+                </p>
+                <ul class="projet-techno">
+                    <li>Symfony 6.4</li><li>Tailwind</li><li>MySQL</li>
+                </ul>
+            </article>
+
+            <article class="projet-carte reveal" data-tilt>
+                <div class="projet-haut">
+                    <span class="projet-tag">Web App</span>
+                </div>
+                <h3 class="projet-titre">EsportMatch</h3>
+                <p class="projet-desc">
+                    Plateforme de mise en relation entre joueurs et équipes esport,
+                    avec profils, recherche et matchmaking.
+                </p>
+                <ul class="projet-techno">
+                    <li>JavaScript</li><li>API REST</li><li>SQL</li>
+                </ul>
+            </article>
+
+            <article class="projet-carte reveal" data-tilt>
+                <div class="projet-haut">
+                    <span class="projet-tag">Projet groupe</span>
+                    <div class="projet-liens">
+                        <a href="https://github.com/IItoXX/GRP6-NovaMedica" target="_blank" rel="noopener" aria-label="Code">↗</a>
+                    </div>
+                </div>
+                <h3 class="projet-titre">NovaMedica</h3>
+                <p class="projet-desc">
+                    Application de gestion médicale développée en équipe, centrée sur
+                    l'expérience utilisateur et la fiabilité des données.
+                </p>
+                <ul class="projet-techno">
+                    <li>Full-Stack</li><li>Base de données</li><li>UX</li>
+                </ul>
+            </article>
+
+            <article class="projet-carte reveal" data-tilt>
+                <div class="projet-haut">
+                    <span class="projet-tag">Outil</span>
+                    <div class="projet-liens">
+                        <a href="https://github.com/IItoXX/Streamer-Planning" target="_blank" rel="noopener" aria-label="Code">↗</a>
+                    </div>
+                </div>
+                <h3 class="projet-titre">Streamer Planning</h3>
+                <p class="projet-desc">
+                    Outil de planification pour streamers : organisation des sessions,
+                    calendrier visuel et gestion des créneaux.
+                </p>
+                <ul class="projet-techno">
+                    <li>JavaScript</li><li>Front</li><li>UI</li>
+                </ul>
+            </article>
+
+            <article class="projet-carte reveal projet-plus" data-tilt>
+                <h3 class="projet-titre">Et plus encore…</h3>
+                <p class="projet-desc">
+                    Retrouve l'ensemble de mes projets et expérimentations sur mon
+                    GitHub.
+                </p>
+                <a href="https://github.com/IItoXX" target="_blank" rel="noopener" class="bouton bouton-vide">Voir GitHub</a>
+            </article>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <div class="section-entete reveal">
+            <span class="section-num">04</span>
+            <h2 class="section-titre">Contact</h2>
+        </div>
+        <div class="contact-contenu reveal">
+            <h3>Travaillons ensemble.</h3>
+            <p>
+                Une opportunité, une question ou simplement envie d'échanger ?
+                Ma boîte mail est toujours ouverte.
+            </p>
+            <a href="mailto:allanrenaud34@gmail.com" class="bouton bouton-plein bouton-large">allanrenaud34@gmail.com</a>
+            <div class="contact-reseaux">
+                <a href="https://github.com/IItoXX" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pied">
+        <p>© 2026 Allan Renaud — Conçu et développé avec passion.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
